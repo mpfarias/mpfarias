@@ -2,7 +2,7 @@
 <h1 align="center">Marcelo Farias</h1>
 
 <h3 align="center">
-  Applied AI & Software Development
+  Technical Lead | Applied AI & Software Development
 </h3>
 
 <p align="center">
@@ -13,7 +13,7 @@
   <a href="https://www.linkedin.com/in/mpfarias">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://marcelofarias.dev.br">
+  <a href="https://www.marcelofarias.dev.br">
     <img src="https://img.shields.io/badge/Portfolio-0D9488?style=for-the-badge&logo=googlechrome&logoColor=white" />
   </a>
   <a href="mailto:mpfarias85@gmail.com">
@@ -25,11 +25,13 @@
 
 ## About Me
 
-I am a Software Developer focused on Applied Artificial Intelligence, Large Language Model (LLM) integration, workflow automation, and full-stack development.
+I am a hands-on Technical Lead and Full-Stack Developer focused on Applied Artificial Intelligence, Large Language Model (LLM) integration, workflow automation, and full-stack development.
 
 I hold a Bachelor's degree in Information Systems and have over 16 years of professional experience in public safety, combining operational knowledge with software development to address real-world challenges.
 
-Since March 2024, I have been developing technology solutions for mission-critical environments, including AI-assisted emergency communication systems and institutional management platforms.
+Since March 2024, I have coordinated software development activities at the Operations Center (COPOM) of the Military Police of the Federal District (PMDF), while directly developing AI-assisted emergency communication systems and institutional management platforms.
+
+My functional responsibilities include defining technical architecture, selecting technologies, coordinating development priorities in alignment with institutional leadership, evaluating operational requirements, and overseeing implementation, deployment and maintenance. Technical Lead describes these responsibilities, not a formal military rank or people-management position.
 
 My professional interests include:
 
@@ -38,6 +40,7 @@ My professional interests include:
 - Human-in-the-Loop AI Systems
 - Full-Stack Software Development
 - REST API Development and System Integration
+- Technical Leadership and Software Architecture
 - Digital Transformation
 - Public Safety Technology
 
